@@ -24,3 +24,5 @@
 - An official WPF Launcher for my next games.
 - The maintenance of my own website.
 - The development of a video game in Godot Engine `(using C# and 3D custom assets)`.
+
+![More about me](./MoreAboutMe.png)
