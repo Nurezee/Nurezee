@@ -1,15 +1,15 @@
-# Hi guys, i'm Nurezee ! 👋
+# Hi guys, I'm Nurezee ! 👋
 
 ## Welcome to my GitHub.
 
 ## What kind of stuff can you find here ? 🤔
 
-### I'm a `self-employed software developer`, so I basically produce my owm websites, video games and applications.
+### I'm a `self-employed software developer`, so I basically produce my own websites, video games and applications.
 
 ***
 ### Yet, I'm also a student. So, I keep discovering new technologies and other ways to produce code.
 
-### My main stack is `C# + .NET/WPF, Java, PostreSQL`, thus I'm a back-end dev. But I also use front-end stack : `~HTML, CSS, JS~`. 🖱️
+### My main stack is `C# + .NET/WPF, Java, PostgreSQL`, thus I'm a back-end dev. But I also use front-end stack : `~HTML, CSS, JS~`. 🖱️
 
 ### Coding and computer science aren't my only hobbies. I do play piano, I'm an author and a content creator.
 
